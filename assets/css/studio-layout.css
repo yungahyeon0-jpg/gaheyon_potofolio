@@ -333,11 +333,19 @@ h1,h2,h3,h4,h5,h6{font-family:var(--serif)!important}
 .bgm-toggle:hover{background:var(--ink);color:var(--paper)}
 .bgm-bars{display:inline-flex;align-items:flex-end;gap:2px;height:12px}
 .bgm-bars i{display:block;width:2px;height:3px;background:currentColor;border-radius:1px}
-.bgm-toggle.is-on .bgm-bars i{animation:bgmBar 1s ease-in-out infinite}
-.bgm-toggle.is-on .bgm-bars i:nth-child(2){animation-delay:.2s}
-.bgm-toggle.is-on .bgm-bars i:nth-child(3){animation-delay:.4s}
+.is-on .bgm-bars i{animation:bgmBar 1s ease-in-out infinite}
+.is-on .bgm-bars i:nth-child(2){animation-delay:.2s}
+.is-on .bgm-bars i:nth-child(3){animation-delay:.4s}
 @keyframes bgmBar{0%,100%{height:3px}50%{height:12px}}
-@media(prefers-reduced-motion:reduce){.bgm-toggle.is-on .bgm-bars i{animation:none;height:8px}}
+@media(prefers-reduced-motion:reduce){.is-on .bgm-bars i{animation:none;height:8px}}
+
+/* Detail: 작품 정보 위쪽 '지금 재생 중' 표시 (누르면 켜고 끔) */
+.bgm-now{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;max-width:100%;margin:0 0 18px;padding:8px 16px 8px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.45);color:var(--muted);font-size:11px;letter-spacing:.04em;line-height:1.3;text-align:left;cursor:pointer;transition:background .25s,border-color .25s,color .25s}
+.bgm-now:hover{background:var(--paper-2);border-color:var(--ink);color:var(--ink)}
+.bgm-now.is-on{color:var(--ink);border-color:var(--ink)}
+.bgm-now .bgm-bars{flex:none}
+.bgm-now-state{flex:none;font-size:9px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.bgm-now-title{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--serif);font-style:italic;font-size:13px}
 
 /* Lightbox: 확대 이미지·영상은 화면의 70%까지만 */
 .glightbox-container .gslide-image img{max-width:70vw!important;max-height:70vh!important;width:auto!important;height:auto!important;object-fit:contain}
@@ -446,7 +454,38 @@ h1,h2,h3,h4,h5,h6{font-family:var(--serif)!important}
 .resume .resume-side .profile-img{text-align:left!important}
 .resume .resume-side .profile-img img{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:4/5;object-fit:cover;border:0!important;border-radius:2px!important}
 .resume .resume-side h3,.resume .resume-section h3{font-family:inherit!important;font-size:10px!important;font-weight:700!important;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)!important;margin:0 0 14px!important;padding-bottom:12px;border-bottom:1px solid var(--line)}
-.resume .resume-side h3.mt-4,.resume .resume-side .skills-animation{margin-top:36px!important}
+.resume .resume-side h3.mt-4,.resume .resume-side .skills-animation,.resume .resume-side .tool-stack{margin-top:36px!important}
+
+/* Resume: 사용 가능한 프로그램 아이콘 */
+.tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px;margin:16px 0 0;padding:0}
+.tool-grid li{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.tool-icon{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-family:var(--sans);font-weight:700;font-size:20px;letter-spacing:-.02em;line-height:1;
+  box-shadow:0 2px 8px rgba(0,0,0,.08);transition:transform .25s ease}
+.tool-grid li:hover .tool-icon{transform:translateY(-3px)}
+.tool-name{font-size:11px;color:var(--muted);letter-spacing:.02em;line-height:1.3}
+.tool-icon.t-ps{background:#001E36;color:#31A8FF;border:2px solid #31A8FF}
+.tool-icon.t-ai{background:#330000;color:#FF9A00;border:2px solid #FF9A00}
+.tool-icon.t-pr{background:#00005B;color:#9999FF;border:2px solid #9999FF}
+.tool-icon.t-ae{background:#00005B;color:#D291FF;border:2px solid #D291FF}
+.tool-icon.t-figma{background:#1E1E1E}
+.tool-icon.t-gen{background:linear-gradient(135deg,#7B61FF,#FF6BB5 60%,#FFB86B);color:#fff;font-size:24px}
+.tool-icon.t-artcraft{background:#F4EFE6;color:#C2412D;border:2px solid #C2412D;font-size:22px}
+.tool-icon.t-word{background:#185ABD;color:#fff}
+.tool-icon.t-ppt{background:#C43E1C;color:#fff}
+.tool-icon.t-excel{background:#107C41;color:#fff}
+/* AI Tools: 눌러서 사용하는 AI 목록 펼치기 */
+.tool-toggle{display:flex;flex-direction:column;align-items:center;gap:8px;background:none;border:0;padding:0;cursor:pointer;font:inherit}
+.tool-toggle:hover .tool-icon{transform:translateY(-3px)}
+.tool-toggle .bi-chevron-down{font-size:9px;display:inline-block;margin-left:2px;transition:transform .25s ease}
+.tool-toggle[aria-expanded="true"] .bi-chevron-down{transform:rotate(180deg)}
+.tool-toggle[aria-expanded="true"] .tool-name{color:var(--ink)}
+.ai-tool-list{margin-top:18px;padding:16px 18px;border:1px solid var(--paper-2);border-radius:12px;background:#fff;animation:aiToolIn .25s ease}
+.ai-tool-list[hidden]{display:none}
+.ai-tool-list p{margin:0 0 10px;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.ai-tool-list ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
+.ai-tool-list li{font-size:12px;color:var(--ink);padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--paper-2)}
+@keyframes aiToolIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 .resume .resume-side > p{font-size:13.5px!important;line-height:1.9;color:#55585A!important}
 .resume .resume-side .contact-info li{display:flex;align-items:center;gap:10px;margin-bottom:10px!important;font-size:13px;color:var(--ink)!important}
 .resume .resume-side .contact-info li i{width:auto!important;margin:0!important;color:var(--muted)!important;font-size:13px}
@@ -476,6 +515,10 @@ h1,h2,h3,h4,h5,h6{font-family:var(--serif)!important}
 .resume .resume-section .resume-item ul li{position:relative;padding-left:14px;margin-bottom:4px!important;font-size:13px!important;line-height:1.8}
 .resume .resume-section .resume-item ul li:before{content:"";position:absolute;left:0;top:.85em;width:6px;height:1px;background:var(--muted)}
 .resume .resume-section .resume-item p:not(.company){font-size:13px!important;line-height:1.8}
+/* Certifications: 항목이 많아 글자와 간격을 작게 */
+.resume .resume-certs .resume-item{padding:12px 0!important}
+.resume .resume-certs .resume-item h4{font-family:var(--sans)!important;font-size:14px!important;margin:0!important}
+.resume .resume-certs .resume-item h5{margin:2px 0 0!important}
 @media(max-width:991px){
   .resume .col-lg-8{padding-left:calc(var(--bs-gutter-x) * .5)!important;margin-top:48px}
 }

@@ -21,6 +21,25 @@
   audio.insertAdjacentElement('afterend', btn);
   var label = btn.querySelector('.bgm-label');
 
+  // 작품 정보 위쪽 '지금 재생 중' 표시 (곡 이름은 data-title, 없으면 파일 이름)
+  var title = audio.getAttribute('data-title');
+  if (!title) {
+    var file = decodeURIComponent((audio.getAttribute('src') || '').split('/').pop());
+    title = file.replace(/\.[^.]+$/, '');
+  }
+  var now = null, nowState = null;
+  var heroInfo = document.querySelector('.detail-hero-info');
+  if (heroInfo) {
+    now = document.createElement('button');
+    now.type = 'button';
+    now.className = 'bgm-now';
+    now.innerHTML = '<span class="bgm-bars" aria-hidden="true"><i></i><i></i><i></i></span>' +
+      '<span class="bgm-now-state"></span><span class="bgm-now-title"></span>';
+    now.querySelector('.bgm-now-title').textContent = '♪ ' + title;
+    nowState = now.querySelector('.bgm-now-state');
+    heroInfo.insertBefore(now, heroInfo.firstChild);
+  }
+
   var userOff = false;
   try { userOff = localStorage.getItem(KEY) === 'off'; } catch (e) {}
   audio.volume = VOLUME;
@@ -31,6 +50,12 @@
     btn.setAttribute('aria-pressed', on ? 'true' : 'false');
     btn.setAttribute('aria-label', on ? '배경 음악 끄기' : '배경 음악 켜기');
     label.textContent = on ? 'BGM ON' : 'BGM OFF';
+    if (now) {
+      now.classList.toggle('is-on', on);
+      now.setAttribute('aria-pressed', on ? 'true' : 'false');
+      now.setAttribute('aria-label', (on ? '배경 음악 재생 중: ' : '배경 음악 꺼짐: ') + title + (on ? ' (누르면 끄기)' : ' (누르면 켜기)'));
+      nowState.textContent = on ? 'Now Playing' : 'BGM Off';
+    }
   }
   function play() { var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
   function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
@@ -38,16 +63,18 @@
   audio.addEventListener('play', render);
   audio.addEventListener('pause', render);
 
-  btn.addEventListener('click', function (e) {
+  function toggle(e) {
     e.stopPropagation();
     resumeAfterVideo = false;
     if (audio.paused) { userOff = false; save('on'); play(); }
     else { userOff = true; save('off'); audio.pause(); }
-  });
+  }
+  btn.addEventListener('click', toggle);
+  if (now) now.addEventListener('click', toggle);
 
   var GESTURES = ['click', 'touchstart', 'keydown'];
   function firstGesture(e) {
-    if (e && btn.contains(e.target)) return; // 버튼 클릭은 버튼이 직접 처리
+    if (e && (btn.contains(e.target) || (now && now.contains(e.target)))) return; // 버튼 클릭은 버튼이 직접 처리
     GESTURES.forEach(function (t) { document.removeEventListener(t, firstGesture, true); });
     if (!userOff && audio.paused && !resumeAfterVideo) play();
   }
