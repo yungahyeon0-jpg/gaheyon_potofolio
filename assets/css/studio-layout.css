@@ -347,6 +347,22 @@ h1,h2,h3,h4,h5,h6{font-family:var(--serif)!important}
 .bgm-now-state{flex:none;font-size:9px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
 .bgm-now-title{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--serif);font-style:italic;font-size:13px}
 
+/* Detail: Music 섹션 재생 바 (bgm.js가 .bgm-player 안을 채움) */
+.bgm-player{display:flex;align-items:center;gap:16px;margin:24px 0 0;padding:14px 18px 14px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.45)}
+.bgm-player-btn{flex:none;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:var(--ink);color:var(--paper);font-size:22px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .2s,background .2s}
+.bgm-player-btn:hover{transform:scale(1.06)}
+.bgm-player-btn .bi-play-fill{margin-left:3px}
+.bgm-player-main{flex:1;min-width:0}
+.bgm-player-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px}
+.bgm-player-title{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--serif);font-style:italic;font-size:15px;color:var(--ink)}
+.bgm-player-time{flex:none;font-size:11px;letter-spacing:.04em;color:var(--muted);font-variant-numeric:tabular-nums}
+.bgm-player-seek{--p:0%;display:block;width:100%;height:16px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer}
+.bgm-player-seek::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:linear-gradient(to right,var(--ink) var(--p),var(--line) var(--p))}
+.bgm-player-seek::-moz-range-track{height:3px;border-radius:2px;background:linear-gradient(to right,var(--ink) var(--p),var(--line) var(--p))}
+.bgm-player-seek::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;margin-top:-4.5px;border-radius:50%;background:var(--ink);border:0}
+.bgm-player-seek::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--ink);border:0}
+.bgm-player-seek:focus-visible{outline:2px solid var(--clay);outline-offset:4px}
+
 /* Lightbox: 확대 이미지·영상은 화면의 70%까지만 */
 .glightbox-container .gslide-image img{max-width:70vw!important;max-height:70vh!important;width:auto!important;height:auto!important;object-fit:contain}
 /* Lightbox video: large, centered, video fills the player (no left-shift / shrink) */
