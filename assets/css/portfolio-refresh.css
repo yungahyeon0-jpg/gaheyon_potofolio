@@ -83,7 +83,6 @@ a:hover{color:var(--clay)}
   .studio-header-inner{gap:10px;padding:0 15px}
   .studio-header .navmenu ul{gap:9px}
   .studio-header .navmenu a{font-size:9px!important;letter-spacing:0}
-  .studio-header .navmenu li:nth-child(3){display:none}
   .container{padding-left:20px!important;padding-right:20px!important}
   .portfolio-item{width:100%}
   .resume-side,.resume-section{padding:21px!important}
