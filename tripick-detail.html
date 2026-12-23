@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TripPick App Design | Portfolio YGH</title>
+  <meta name="description" content="윤가현 포트폴리오 — 여행 도감 앱 TripPick UX/UI 디자인">
+  <meta name="robots" content="noindex, nofollow">
+  <link href="assets/img/icon/Yoon1.png" rel="icon">
+  <link href="assets/img/icon/Yoon1.png" rel="apple-touch-icon">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS Files -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/portfolio-refresh.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+  <link href="assets/css/studio-layout.css" rel="stylesheet">
+  <style>
+    .trip-detail{word-break:keep-all}
+    .trip-detail .detail-hero-media{background:#fff}
+    .trip-detail .detail-hero-media img{object-fit:contain}
+    .trip-detail .trip-shot{max-width:320px;margin:0 auto}
+    .trip-detail .trip-shot img{border-radius:28px;border:7px solid #14191F;box-shadow:0 24px 50px -20px rgba(18,56,92,.45)}
+
+    /* Prototype */
+    .trip-proto{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,5vw,72px);align-items:center;background:linear-gradient(180deg,#DDF0FB 0%,#F2F9FD 100%);border-radius:28px;padding:clamp(24px,4vw,56px)}
+    .trip-proto-text h2{margin-bottom:14px}
+    .trip-proto-text ol{margin:18px 0 26px;padding-left:20px;line-height:1.9}
+    .trip-proto-text li{color:#3F4E5C!important}
+    .trip-proto-text .btn-proto{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;background:#2F86C6;color:#fff;font-weight:600;font-size:14px;text-decoration:none}
+    .trip-proto-text .btn-proto:hover{background:#1F6FA8;color:#fff}
+    .trip-proto-text small{display:block;margin-top:12px;color:#5d7282;font-size:12px}
+    .trip-phone-box{width:390px;max-width:100%;height:844px}
+    .trip-phone{width:390px;height:844px;border-radius:52px;background:#14191F;padding:12px;box-shadow:0 30px 70px -24px rgba(16,48,72,.55);transform-origin:top left}
+    .trip-phone iframe{display:block;width:100%;height:100%;border:0;border-radius:40px;background:#F8FCFE}
+    @media(max-width:991px){
+      .trip-proto{grid-template-columns:minmax(0,1fr)}
+      .trip-phone-box{margin:0 auto}
+    }
+
+    /* 상세페이지 보드 */
+    .trip-boards{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+    .trip-boards a{display:block;line-height:0}
+    .trip-boards img{width:100%;height:auto;display:block}
+  </style>
+</head>
+
+<body class="detail-page trip-detail">
+
+  <header id="header" class="header studio-header">
+    <div class="studio-header-inner">
+      <a class="studio-wordmark" href="index.html#hero" aria-label="Yoon Gahyeon home">YGH<span>.</span></a>
+      <nav id="navmenu" class="navmenu" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="index.html#skills">Archive</a></li>
+          <li><a href="index.html#portfolio" class="active">Projects</a></li>
+          <li><a href="index.html#resume">About</a></li>
+        </ul>
+      </nav>
+      <p class="studio-side-foot">Design · Film · Art</p>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Detail Hero -->
+    <section class="detail-hero">
+      <div class="detail-hero-media">
+        <img src="assets/img/tripick/cover.jpg" alt="TripPick 앱의 여행 도감, 홈, 지도 화면">
+      </div>
+      <div class="detail-hero-info" data-aos="fade-left">
+        <p class="detail-index">Design / App</p>
+        <h1>TripPick</h1>
+        <p class="detail-tagline">여행을 추억하고 수집하는 나만의 여행 도감</p>
+        <p class="detail-quote">"보관의 번거로움 없이, 그때의 아날로그 감성 그대로"<br>영수증과 티켓을 AI로 스캔하고, 다녀온 곳을 카드로 모으는 여행 기록 앱</p>
+        <dl class="detail-meta">
+          <div><dt>Project Type</dt><dd>Mobile App UX/UI</dd></div>
+          <div><dt>Role</dt><dd>서비스 기획 · UX/UI 디자인</dd></div>
+          <div><dt>Year</dt><dd>2026</dd></div>
+          <div class="wide"><dt>Tools</dt><dd>Figma · Claude (프로토타입 구현)</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Tabs -->
+    <nav class="detail-tabs" aria-label="프로젝트 내용">
+      <ul>
+        <li><a href="#overview" class="active">Overview</a></li>
+        <li><a href="#prototype">Prototype</a></li>
+        <li><a href="#detail">Detail Page</a></li>
+      </ul>
+    </nav>
+
+    <div class="detail-body">
+
+      <section id="overview" class="detail-block">
+        <div class="detail-split">
+          <div>
+            <p class="detail-label">Overview</p>
+            <h2>Project Overview</h2>
+            <p>여행지에서 모은 티켓, 영수증, 지도는 예쁘게 모으고 싶지만 정리가 어렵습니다. 결국 서랍 속에 쌓이거나 버려지곤 합니다.</p>
+            <p>TripPick은 실물 영수증과 티켓을 AI로 스캔해 여행 타임라인으로 정리하고, 방문한 장소를 카드로 모아 도감을 채워 가는 게이미피케이션 여행 기록 앱입니다. Figma로 화면을 디자인하고, Claude와 함께 실제로 눌러 볼 수 있는 웹 앱으로 구현했습니다.</p>
+          </div>
+          <div class="detail-media trip-shot"><img src="assets/img/tripick/screen-home.jpg" alt="TripPick 홈 화면" loading="lazy"></div>
+        </div>
+      </section>
+
+      <section id="prototype" class="detail-block">
+        <div class="trip-proto">
+          <div class="trip-proto-text">
+            <p class="detail-label">Prototype</p>
+            <h2>직접 눌러 보는 TripPick</h2>
+            <p>디자인 시안을 바탕으로 직접 구현한 웹 앱입니다. 휴대폰 화면을 실제 앱처럼 눌러 보세요.</p>
+            <ol>
+              <li>온보딩을 넘기고 &lsquo;비회원으로 먼저 둘러보기&rsquo;로 홈에 들어갑니다.</li>
+              <li>지도 탭에서 세계 지도와 국가별 일러스트 지도를 열어 봅니다. 드래그로 이동하고, 휠이나 +/− 버튼으로 확대하며, 두 번 눌러 핀을 찍을 수 있습니다.</li>
+              <li>여행도감, 앨범, MY 탭에서 도감 카드 수집과 여행 기록 흐름을 확인합니다.</li>
+            </ol>
+            <a class="btn-proto" href="tripick-app/index.html" target="_blank" rel="noopener">새 창에서 크게 보기 <i class="bi bi-box-arrow-up-right"></i></a>
+            <small>입력한 기록과 핀은 이 브라우저에만 저장되며, 서버로 전송되지 않습니다.</small>
+          </div>
+          <div class="trip-phone-box"><div class="trip-phone">
+            <iframe src="tripick-app/index.html" title="TripPick 여행 도감 앱" loading="lazy"></iframe>
+          </div></div>
+        </div>
+      </section>
+
+      <section id="detail" class="detail-block">
+        <div class="detail-head">
+          <p class="detail-label">Detail Page</p>
+          <h2>기획부터 화면까지</h2>
+          <p>기획 배경, 리서치, 컨셉과 설계, 화면 디자인을 정리한 상세페이지입니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
+        </div>
+        <div class="trip-boards">
+          <a href="assets/img/tripick/board-01-main.jpg" class="glightbox" data-gallery="tripick" title="01 표지 · 기획 배경"><img src="assets/img/tripick/board-01-main.jpg" alt="TripPick 표지와 기획 배경" loading="lazy" width="1440" height="2140"></a>
+          <a href="assets/img/tripick/board-02-research.jpg" class="glightbox" data-gallery="tripick" title="02 리서치"><img src="assets/img/tripick/board-02-research.jpg" alt="TripPick 리서치" loading="lazy" width="1440" height="3960"></a>
+          <a href="assets/img/tripick/board-03-concept.jpg" class="glightbox" data-gallery="tripick" title="03 컨셉 · 설계"><img src="assets/img/tripick/board-03-concept.jpg" alt="TripPick 컨셉과 설계" loading="lazy" width="1440" height="3700"></a>
+          <a href="assets/img/tripick/board-04-screens1.jpg" class="glightbox" data-gallery="tripick" title="04 온보딩 · AI 스캔"><img src="assets/img/tripick/board-04-screens1.jpg" alt="TripPick 온보딩과 AI 스캔 화면" loading="lazy" width="1440" height="2120"></a>
+          <a href="assets/img/tripick/board-05-screens2.jpg" class="glightbox" data-gallery="tripick" title="05 여행도감 · 지도"><img src="assets/img/tripick/board-05-screens2.jpg" alt="TripPick 여행도감과 지도 화면" loading="lazy" width="1440" height="3000"></a>
+          <a href="assets/img/tripick/board-06-screens3.jpg" class="glightbox" data-gallery="tripick" title="06 앨범 · MY"><img src="assets/img/tripick/board-06-screens3.jpg" alt="TripPick 앨범과 MY 화면" loading="lazy" width="1440" height="2640"></a>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Prev / Next -->
+    <nav class="detail-next" aria-label="다른 프로젝트">
+      <a href="portfolio-site-detail.html"><span>← Previous</span><strong>YGH Portfolio</strong></a>
+      <a href="trainee-detail.html"><span>Next →</span><strong>Trainee Collection</strong></a>
+    </nav>
+
+  </main>
+
+  <footer id="footer" class="footer position-relative">
+    <div class="container">
+      <div class="copyright text-center">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Yoongh</strong> <span>All Rights Reserved</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS Files -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/detail.js"></script>
+
+  <script>
+    // 좁은 화면에서는 휴대폰 프레임을 비율 그대로 축소
+    (function () {
+      var box = document.querySelector('.trip-phone-box');
+      if (!box) return;
+      var phone = box.querySelector('.trip-phone');
+      function fit() {
+        var s = Math.min(1, box.clientWidth / 390);
+        phone.style.transform = s < 1 ? 'scale(' + s + ')' : '';
+        box.style.height = (844 * s) + 'px';
+      }
+      fit();
+      window.addEventListener('resize', fit);
+    })();
+  </script>
+
+</body>
+
+</html>

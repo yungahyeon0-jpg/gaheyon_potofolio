@@ -131,11 +131,9 @@
         <h2>Categories.</h2>
       </div>
       <div class="studio-cat-grid" data-aos="fade-up" data-aos-delay="100">
-        <a class="cat-box" href="#portfolio" data-cat=".filter-photography"><i class="bi bi-droplet"></i><strong>Branding</strong><span>브랜드 디자인</span></a>
-        <a class="cat-box" href="#portfolio" data-cat=".filter-design"><i class="bi bi-layers"></i><strong>Design</strong><span>포스터 · 그래픽</span></a>
-        <a class="cat-box" href="#portfolio" data-cat=".filter-automotive"><i class="bi bi-emoji-smile"></i><strong>Character</strong><span>캐릭터 디자인</span></a>
-        <a class="cat-box" href="#portfolio" data-cat=".filter-nature"><i class="bi bi-film"></i><strong>Video</strong><span>영상 · 모션</span></a>
         <a class="cat-box" href="#portfolio" data-cat="*"><i class="bi bi-grid"></i><strong>All</strong><span>전체 프로젝트</span></a>
+        <a class="cat-box" href="#portfolio" data-cat=".filter-design"><i class="bi bi-layers"></i><strong>Design</strong><span>브랜드 · 캐릭터 · 그래픽</span></a>
+        <a class="cat-box" href="#portfolio" data-cat=".filter-nature"><i class="bi bi-film"></i><strong>Video</strong><span>영상 · 모션</span></a>
       </div>
     </section><!-- /Explore by Category -->
 
@@ -151,12 +149,21 @@
           <button type="button" class="cat-subtitle-reset">전체 보기 <i class="bi bi-x-lg"></i></button>
         </p>
         <!-- Video 를 골랐을 때만 보이는 세부 필터 -->
-        <div class="video-subfilters" hidden>
+        <div class="video-subfilters" data-parent=".filter-nature" hidden>
           <button type="button" class="is-active" data-sub=".filter-nature">All</button>
           <button type="button" data-sub=".video-commercial">Commercial</button>
           <button type="button" data-sub=".video-promotion">Promotion</button>
           <button type="button" data-sub=".video-film">Film</button>
           <button type="button" data-sub=".video-animation">Animation</button>
+        </div>
+        <!-- Design 을 골랐을 때만 보이는 세부 필터 -->
+        <div class="video-subfilters" data-parent=".filter-design" hidden>
+          <button type="button" class="is-active" data-sub=".filter-design">All</button>
+          <button type="button" data-sub=".filter-automotive">Character</button>
+          <button type="button" data-sub=".filter-photography">Branding</button>
+          <button type="button" data-sub=".design-poster">Poster</button>
+          <button type="button" data-sub=".design-app">App &amp; Web</button>
+          <button type="button" data-sub=".design-cardnews">Card News</button>
         </div>
         <p class="cat-subtitle-default">아이디어의 시작부터 마지막 디테일까지, 직접 기획하고 완성한 작업들입니다.</p>
       </div><!-- End Section Title -->
@@ -178,6 +185,9 @@
                   <li data-filter=".video-promotion">Promotion</li>
                   <li data-filter=".video-film">Film</li>
                   <li data-filter=".video-animation">Animation</li>
+                  <li data-filter=".design-poster">Poster</li>
+                  <li data-filter=".design-app">App &amp; Web</li>
+                  <li data-filter=".design-cardnews">Card News</li>
                 </ul>
               </div>
             </div>
@@ -350,7 +360,7 @@
                   </div>
                 </div><!-- End Portfolio video 동백커피 도라지 진액 Item -->
 
-                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-photography">
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-photography filter-design">
                   <div class="portfolio-wrap">
                     <img src="assets/img/WhitchsLab/WL세트.png" class="img-fluid" alt="Witch's Lab 브랜드 세트" loading="lazy">
                     <div class="portfolio-info">
@@ -366,7 +376,7 @@
                   </div>
                 </div><!-- End Portfolio Brand Item -->
 
-                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-photography">
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-photography filter-design">
                   <div class="portfolio-wrap">
                     <img src="assets/img/해온_포폴/Haeon_Skincare_Display (1).png" class="img-fluid" alt="HAEON 스킨케어" loading="lazy">
                     <div class="portfolio-info">
@@ -382,7 +392,7 @@
                   </div>
                 </div><!-- End Portfolio HAEON Item -->
 
-                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-automotive filter-nature">
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-automotive filter-design filter-nature">
                   <div class="portfolio-wrap">
                     <img src="assets/img/MongleBears/몽글베어즈 메인이미지.png" class="img-fluid fit-contain" alt="Portfolio Image" loading="lazy">
                     <div class="portfolio-info">
@@ -398,7 +408,7 @@
                   </div>
                 </div><!-- End Portfolio Charator  Item -->
 
-                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-automotive">
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-automotive filter-design">
                   <div class="portfolio-wrap">
                     <img src="assets/img/arang/arang_main.png" class="img-fluid fit-contain" alt="Arang 캐릭터" loading="lazy">
                     <div class="portfolio-info">
@@ -461,6 +471,70 @@
                     </div>
                   </div>
                 </div><!-- End Portfolio Design Card News Item -->
+
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-design">
+                  <div class="portfolio-wrap">
+                    <img src="assets/img/diary2027/cover.jpg" class="img-fluid" alt="브라우저와 휴대폰에 띄운 2027 다이어리" loading="lazy">
+                    <div class="portfolio-info">
+                      <div class="content">
+                        <span class="category">Design · App &amp; Web</span>
+                        <h4>2027 다이어리</h4>
+                        <div class="portfolio-links">
+                          <a aria-label="이미지 크게 보기" title="이미지 크게 보기" href="assets/img/diary2027/cover.jpg" class="glightbox"><i class="bi bi-plus-lg"></i></a>
+                          <a aria-label="프로젝트 상세 페이지 보기" title="프로젝트 상세 페이지 보기" href="./diary-detail.html"><i class="bi bi-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div><!-- End Portfolio Design 2027 Diary Item -->
+
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-design">
+                  <div class="portfolio-wrap">
+                    <img src="assets/img/portfolio-site/cover.jpg" class="img-fluid" alt="YGH 포트폴리오 웹사이트 첫 화면" loading="lazy">
+                    <div class="portfolio-info">
+                      <div class="content">
+                        <span class="category">Design · Web</span>
+                        <h4>YGH Portfolio</h4>
+                        <div class="portfolio-links">
+                          <a aria-label="이미지 크게 보기" title="이미지 크게 보기" href="assets/img/portfolio-site/cover.jpg" class="glightbox"><i class="bi bi-plus-lg"></i></a>
+                          <a aria-label="프로젝트 상세 페이지 보기" title="프로젝트 상세 페이지 보기" href="./portfolio-site-detail.html"><i class="bi bi-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div><!-- End Portfolio Design Website Item -->
+
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-design">
+                  <div class="portfolio-wrap">
+                    <img src="assets/img/tripick/cover.jpg" class="img-fluid" alt="TripPick 여행 도감 앱 화면" loading="lazy">
+                    <div class="portfolio-info">
+                      <div class="content">
+                        <span class="category">Design · App</span>
+                        <h4>TripPick</h4>
+                        <div class="portfolio-links">
+                          <a aria-label="이미지 크게 보기" title="이미지 크게 보기" href="assets/img/tripick/cover.jpg" class="glightbox"><i class="bi bi-plus-lg"></i></a>
+                          <a aria-label="프로젝트 상세 페이지 보기" title="프로젝트 상세 페이지 보기" href="./tripick-detail.html"><i class="bi bi-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div><!-- End Portfolio Design TripPick Item -->
+
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-design">
+                  <div class="portfolio-wrap">
+                    <img src="assets/img/trainee/cover.jpg" class="img-fluid" alt="Trainee Collection 게임 화면" loading="lazy">
+                    <div class="portfolio-info">
+                      <div class="content">
+                        <span class="category">Design · Game</span>
+                        <h4>Trainee Collection</h4>
+                        <div class="portfolio-links">
+                          <a aria-label="이미지 크게 보기" title="이미지 크게 보기" href="assets/img/trainee/cover.jpg" class="glightbox"><i class="bi bi-plus-lg"></i></a>
+                          <a aria-label="프로젝트 상세 페이지 보기" title="프로젝트 상세 페이지 보기" href="./trainee-detail.html"><i class="bi bi-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div><!-- End Portfolio Design Trainee Item -->
 
 
 
@@ -796,7 +870,7 @@
     (function () {
       var sub = document.querySelector('.cat-subtitle');
       var subDefault = document.querySelector('.cat-subtitle-default');
-      var videoSub = document.querySelector('.video-subfilters');
+      var subGroups = document.querySelectorAll('.video-subfilters');
 
       // Video 작업물에 세부 분류 클래스 부여 (카테고리 표기 "Video · Commercial" 등 기준)
       document.querySelectorAll('#portfolio .portfolio-item.filter-nature').forEach(function (item) {
@@ -807,13 +881,21 @@
         else if (/animation/i.test(cat)) item.classList.add('video-animation');
       });
 
+      // Design 작업물에 세부 분류 클래스 부여 (카테고리 표기 "Design · Poster" 등 기준)
+      document.querySelectorAll('#portfolio .portfolio-item.filter-design').forEach(function (item) {
+        var cat = (item.querySelector('.portfolio-info .category') || {}).textContent || '';
+        if (/poster/i.test(cat)) item.classList.add('design-poster');
+        else if (/app|web/i.test(cat)) item.classList.add('design-app');
+        else if (/card news/i.test(cat)) item.classList.add('design-cardnews');
+      });
+
       function runFilter(filter) {
         var li = document.querySelector('.portfolio-filters li[data-filter="' + filter + '"]');
         if (li) setTimeout(function () { li.click(); }, 50);
       }
 
-      function setActiveSub(filter) {
-        videoSub.querySelectorAll('button').forEach(function (b) {
+      function setActiveSub(group, filter) {
+        group.querySelectorAll('button').forEach(function (b) {
           b.classList.toggle('is-active', b.getAttribute('data-sub') === filter);
         });
       }
@@ -828,16 +910,21 @@
           sub.querySelector('.cat-subtitle-name').textContent = name;
           sub.querySelector('.cat-subtitle-ko').textContent = ko;
         }
-        // Video 를 골랐을 때만 세부 필터 표시 (항상 All 부터)
-        videoSub.hidden = filter !== '.filter-nature';
-        setActiveSub('.filter-nature');
+        // Video · Design 을 골랐을 때만 해당 세부 필터 표시 (항상 All 부터)
+        subGroups.forEach(function (group) {
+          var parent = group.getAttribute('data-parent');
+          group.hidden = filter !== parent;
+          setActiveSub(group, parent);
+        });
       }
 
-      videoSub.querySelectorAll('button').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var f = btn.getAttribute('data-sub');
-          setActiveSub(f);
-          runFilter(f);
+      subGroups.forEach(function (group) {
+        group.querySelectorAll('button').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var f = btn.getAttribute('data-sub');
+            setActiveSub(group, f);
+            runFilter(f);
+          });
         });
       });
 

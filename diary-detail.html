@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2027 다이어리 | Portfolio YGH</title>
+  <meta name="description" content="윤가현 포트폴리오 — 2027 다이어리 앱 · 웹 디자인">
+  <meta name="robots" content="noindex, nofollow">
+  <link href="assets/img/icon/Yoon1.png" rel="icon">
+  <link href="assets/img/icon/Yoon1.png" rel="apple-touch-icon">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS Files -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/portfolio-refresh.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+  <link href="assets/css/studio-layout.css" rel="stylesheet">
+  <!-- 2027 다이어리 상세페이지 전용: 원본 디자인을 포폴 공통 스타일로부터 보호 -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    .diary-page{font-family:'Noto Sans KR',system-ui,sans-serif;color:#1e3a4f;background:#fff;line-height:1.6;word-break:keep-all}
+    .diary-page :is(h1,h2,h3){font-family:'Noto Sans KR',system-ui,sans-serif!important;color:inherit!important;font-weight:700;line-height:1.6}
+    .diary-page dt{font-weight:400}
+    .diary-page img{display:block;max-width:100%}
+    .diary-page .diary-sec{scroll-margin-top:calc(var(--header-h) + 60px)}
+    /* 다른 상세페이지처럼 양옆 여백: 본문 폭을 detail-body와 맞춘 카드로 */
+    .diary-card{width:min(96%,1320px);margin:48px auto 72px;border-radius:18px;overflow:clip;border:1px solid var(--line)}
+    .diary-card-top{margin-top:40px}
+    /* 카드 안 요소는 그대로, 글과 카드 가장자리 사이 여백만 넓게 */
+    .diary-card > div[style*="padding"]{padding-left:6%!important;padding-right:6%!important}
+    .diary-card-top > div > div > div:first-child{flex-basis:380px!important}.diary-card-top > div > div > div:last-child{flex-basis:520px!important}
+    @media(min-width:601px){.diary-card-top h1{white-space:nowrap;font-size:clamp(44px,4.3vw,64px)!important}}
+    .diary-hero-media{background:#eaf6fe}
+    /* 달력 직접 써 보기 버튼 */
+    .diary-try{display:inline-flex;align-items:center;gap:16px;min-height:86px;padding:0 52px;border-radius:999px;background:#e2475a;color:#fff!important;font-size:26px;font-weight:700;text-decoration:none;box-shadow:0 12px 26px -10px rgba(226,71,90,.75);transition:transform .15s,box-shadow .15s,background .15s}
+    .diary-try i{font-size:27px}
+    .diary-try:hover{background:#c93246;transform:translateY(-2px);box-shadow:0 16px 30px -10px rgba(226,71,90,.85);color:#fff!important}
+    .diary-try-sm{margin-top:136px;min-height:81px;padding:0 47px;font-size:25px}
+    .diary-hero-media img{object-fit:cover;object-position:center}
+    .diary-try{white-space:nowrap}
+    @media(max-width:600px){
+      .diary-try,.diary-try-sm{padding:0 34px}
+      .diary-page h1{font-size:44px!important}
+      .diary-page h2{font-size:28px!important}
+    }
+  </style>
+</head>
+
+<body class="detail-page">
+
+  <header id="header" class="header studio-header">
+    <div class="studio-header-inner">
+      <a class="studio-wordmark" href="index.html#hero" aria-label="Yoon Gahyeon home">YGH<span>.</span></a>
+      <nav id="navmenu" class="navmenu" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="index.html#skills">Archive</a></li>
+          <li><a href="index.html#portfolio" class="active">Projects</a></li>
+          <li><a href="index.html#resume">About</a></li>
+        </ul>
+      </nav>
+      <p class="studio-side-foot">Design · Film · Art</p>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Detail Hero -->
+    <section class="detail-hero">
+      <div class="detail-hero-media diary-hero-media">
+        <img src="assets/img/diary2027/hero.jpg" alt="5가지 테마를 띄운 휴대폰과 2027 다이어리 타이틀">
+      </div>
+      <div class="detail-hero-info" data-aos="fade-left">
+        <p class="detail-index">Design / App &amp; Web</p>
+        <h1>2027 다이어리</h1>
+        <p class="detail-tagline">한 해를 보고, 한 달을 계획하고, 한 주를 기록하는 다이어리 앱</p>
+        <p class="detail-quote">"종이 다이어리를 휴대폰과 컴퓨터로"<br>연간 · 월간 · 주간 흐름과 정확한 한국 공휴일, 5가지 테마를 담은 2027년 달력 앱</p>
+        <dl class="detail-meta">
+          <div><dt>Project Type</dt><dd>Web · Android App</dd></div>
+          <div><dt>Role</dt><dd>기획 · 디자인</dd></div>
+          <div><dt>Year</dt><dd>2026</dd></div>
+          <div class="wide"><dt>Tools</dt><dd>HTML/CSS/JS · Capacitor · Claude</dd></div>
+        </dl>
+      </div>
+    </section>
+
+<nav class="detail-tabs" aria-label="프로젝트 내용">
+<ul>
+<li><a href="#overview" class="active">Overview</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#screens">Screens</a></li>
+<li><a href="#themes">Themes</a></li>
+<li><a href="#details">Details</a></li>
+<li><a href="#theme-design">Theme Design</a></li>
+<li><a href="#process">Process</a></li>
+</ul>
+</nav>
+<div class="diary-page diary-card diary-card-top">
+<!-- HERO -->
+<div style="position: relative; overflow: hidden; background: linear-gradient(#cfe9fb, #eaf6fe 70%, #ffffff); padding: 72px 24px 96px">
+<div style="position: relative; max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; align-items: center; gap: 14px">
+<img src="assets/img/diary2027/icon.webp" alt="2027 다이어리 앱 아이콘" style="width: 64px; height: 64px; border-radius: 16px; box-shadow: 0 6px 18px rgba(30,58,79,0.16)">
+<p style="margin: 0; font-size: 15px; font-weight: 500; color: #3c5a70">Personal Project · Calendar App</p>
+</div>
+<h1 style="margin: 0; font-family: 'Noto Serif KR', serif !important; font-size: 64px; line-height: 1.1; letter-spacing: -0.02em">2027 다이어리</h1>
+<p style="margin: 0; font-size: 21px; line-height: 1.55; color: #2d4b60">한 해를 한눈에 보고, 한 달을 계획하고, 한 주를 기록하는 다이어리 앱.&nbsp; 다이어리를 휴대폰과 컴퓨터로 옮겼어요.</p>
+<dl style="margin: 8px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 32px; max-width: 520px">
+<div><dt style="font-size: 13px; color: #4f6b7f">기간</dt><dd style="margin: 2px 0 0; font-size: 16px; font-weight: 500">2026년 12월-2027년 12월</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">역할</dt><dd style="margin: 2px 0 0; font-size: 16px; font-weight: 500">기획 · 디자인</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">형태</dt><dd style="margin: 2px 0 0; font-size: 16px; font-weight: 500">웹 앱 · 안드로이드 앱</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">도구</dt><dd style="margin: 2px 0 0; font-size: 16px; font-weight: 500">HTML/CSS/JS · Capacitor · Claude</dd></div>
+</dl>
+<div style="margin-top:24px"><a href="diary-2027/index.html" target="_blank" rel="noopener" class="diary-try">달력 직접 써 보기 <i class="bi bi-arrow-up-right"></i></a></div>
+</div>
+<div style="flex: 1 1 560px; min-width: 0; position: relative; padding: 0 0 56px 0">
+<div style="border-radius: 14px; overflow: hidden; background: #ffffff; box-shadow: 0 24px 60px rgba(30,58,79,0.18); border: 1px solid #d8e6f0">
+<div aria-hidden="true" style="display: flex; gap: 7px; padding: 11px 14px; background: #f3f8fc; border-bottom: 1px solid #d8e6f0"><span style="width: 11px; height: 11px; border-radius: 50%; background: #e2475a"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #ffd25e"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #7cc8a0"></span></div>
+<img src="assets/img/diary2027/month-cloud.webp" alt="구름 테마의 월간 화면" style="width: 100%; aspect-ratio: 1280 / 1000; object-fit: cover">
+</div>
+<img src="assets/img/diary2027/phone-mallang.webp" alt="휴대폰의 주간 화면, 말랑 테마" style="position: absolute; right: -12px; bottom: 0; width: 30%; aspect-ratio: 390 / 844; object-fit: cover; border-radius: 26px; border: 6px solid #1e3a4f; box-shadow: 0 20px 44px rgba(30,58,79,0.28)">
+</div>
+</div>
+</div>
+
+<!-- 01 OVERVIEW -->
+<div id="overview" class="diary-sec" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 40px">
+<p style="margin: 0 0 10px; font-size: 14px; font-weight: 700; color: #e2475a">01 · 개요</p>
+<h2 style="margin: 0 0 40px; font-family: 'Noto Serif KR', serif !important; font-size: 40px; line-height: 1.25; max-width: 780px">실제 다이어리와 같은 앱 &amp; 웹 2027년 달력<br>폰과 컴퓨터에서 사용해 보세요.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 24px">
+<div style="background: #f3f8fc; border-radius: 18px; padding: 28px">
+<h3 style="margin: 0 0 10px; font-size: 19px">배경</h3>
+<p style="margin: 0; font-size: 16px; color: #2d4b60">실제 다이어리에 쓰는 것과 같은 앱을 만들어서, 종이 다이어리의 무거움을 지우고,&nbsp; 날짜 별 메모를 편하게 확인 할 수 있다.</p>
+</div>
+<div style="background: #f3f8fc; border-radius: 18px; padding: 28px">
+<h3 style="margin: 0 0 10px; font-size: 19px">목표</h3>
+<p style="margin: 0; font-size: 16px; color: #2d4b60">연간 → 월간 → 주간으로 자연스럽게 내려가는 흐름, 정확한 한국 공휴일과 내 취향대로 바꾸는 테마와 표기.</p>
+</div>
+<div style="background: #f3f8fc; border-radius: 18px; padding: 28px">
+<h3 style="margin: 0 0 10px; font-size: 19px">결과</h3>
+<p style="margin: 0; font-size: 16px; color: #2d4b60">브라우저와 데스크톱 앱으로 쓰는 웹 버전, 그리고 Play 스토어 출시를 준비한 안드로이드 앱 프로젝트.</p>
+</div>
+</div>
+</div>
+
+<!-- 02 FEATURES -->
+<div id="features" class="diary-sec" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px">
+<p style="margin: 0 0 10px; font-size: 14px; font-weight: 700; color: #e2475a">02 · 주요 기능</p>
+<h2 style="margin: 0 0 40px; font-family: 'Noto Serif KR', serif !important; font-size: 40px; line-height: 1.25">보고, 칠하고, 적는 세 가지 동작에 집중했어요</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px">
+<div style="border: 1px solid #d8e6f0; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
+<svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#e2475a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>
+<h3 style="margin: 0; font-size: 19px">연간 · 월간 · 주간</h3>
+<p style="margin: 0; font-size: 15px; color: #3c5a70">2026년 12월부터 2027년 12월까지 13개월. 달 제목을 누르면 월간으로, 날짜에서 주간으로 이어 집니다.</p>
+</div>
+<div style="border: 1px solid #d8e6f0; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
+<svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#e2475a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l3 2"></path></svg>
+<h3 style="margin: 0; font-size: 19px">날짜 칠하기와 메모</h3>
+<p style="margin: 0; font-size: 15px; color: #3c5a70">날짜를 누르면 색을 동그랗게 칠하고, 100자 메모를 남길 수 있습니다.</p>
+</div>
+<div style="border: 1px solid #d8e6f0; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
+<svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#e2475a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"></rect><path d="M8 12l3 3 5-6"></path></svg>
+<h3 style="margin: 0; font-size: 19px">주간 기록과 할 일</h3>
+<p style="margin: 0; font-size: 15px; color: #3c5a70">줄 노트처럼 날짜마다 바로 쓰고, 체크박스가 달린 "이번 주 할 일" 8줄로 한 주를 정리해요.</p>
+</div>
+<div style="border: 1px solid #d8e6f0; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
+<svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#e2475a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4h11l-2 4 2 4H5"></path></svg>
+<h3 style="margin: 0; font-size: 19px">정확한 한국 공휴일</h3>
+<p style="margin: 0; font-size: 15px; color: #3c5a70">우주항공청 「2027년 월력요항」 기준. 노동절·제헌절과 대체공휴일 7일까지, 월간·주간에서도 공휴일을 확인 할 수 있습니다.</p>
+</div>
+<div style="border: 1px solid #d8e6f0; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
+<svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#e2475a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 3a9 9 0 0 0 0 18z"></path></svg>
+<h3 style="margin: 0; font-size: 19px">테마 5종 · 표기 3종</h3>
+<p style="margin: 0; font-size: 15px; color: #3c5a70">심플 · 말랑 · 다크 · 구름 · 무드 테마와&nbsp;<br>한글 · 漢字 · English 날짜 표기<br>테마는 계속 추가 업데이트 됩니다.</p>
+</div>
+<div style="border: 1px solid #d8e6f0; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
+<svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#e2475a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"></rect><path d="M11 18h2"></path></svg>
+<h3 style="margin: 0; font-size: 19px">휴대폰 저장과 백업</h3>
+<p style="margin: 0; font-size: 15px; color: #3c5a70">앱은 기기 안에만 저장해 로그인 없이 바로 쓰고, 백업 파일로 새 휴대폰에 옮겨요.</p>
+</div>
+</div>
+</div>
+
+<!-- 04 THEMES -->
+<div id="screens" class="diary-sec" style="background: #f3f8fc; padding: 88px 24px; margin-top: 40px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 72px">
+<div>
+<p style="margin: 0 0 10px; font-size: 14px; font-weight: 700; color: #e2475a">03 · 화면</p>
+<h2 style="margin: 0; font-family: 'Noto Serif KR', serif !important; font-size: 40px; line-height: 1.25">연간, 월간, 주간 페이지로&nbsp;<br>실제 다이어리를 앱과 컴퓨터에서 사용</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<img src="assets/img/diary2027/year-simple.webp" alt="심플 테마의 연간 화면" style="flex: 2 1 560px; min-width: 0; width: 100%; aspect-ratio: 1280 / 1000; object-fit: cover; border-radius: 16px; border: 1px solid #d8e6f0; box-shadow: 0 16px 40px rgba(30,58,79,0.10)">
+<div style="flex: 1 1 280px; min-width: 0">
+<p style="margin: 0 0 6px; font-family: 'Noto Serif KR', serif !important; font-size: 30px; font-weight: 700">연간(Yearly)</p>
+<p style="margin: 0; font-size: 16px; color: #2d4b60">13개월을 한 화면에. 일요일·공휴일은 빨강, 토요일은 파랑, 오늘은 노란 동그라미. 날짜를 누르면 중요한 날은 바로 칠할 수 있고, 아래에는 1년 공휴일 목록으로 확인 가능합니다.</p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap-reverse; gap: 40px; align-items: center">
+<div style="flex: 1 1 280px; min-width: 0">
+<p style="margin: 0 0 6px; font-family: 'Noto Serif KR', serif !important; font-size: 30px; font-weight: 700">월간(Monthly)</p>
+<p style="margin: 0; font-size: 16px; color: #2d4b60">칸 날짜 마다 일정 메모를 두 줄까지 가능합니다. 오른쪽에는 이달의 공휴일과 자동 저장되는 한 달 메모.&nbsp;<br>해당 달을 누르면 다른 달로 바로 갈 수 있습니다.</p>
+</div>
+<img src="assets/img/diary2027/month-cloud.webp" alt="구름 테마의 월간 화면" style="flex: 2 1 560px; min-width: 0; width: 100%; aspect-ratio: 1280 / 1000; object-fit: cover; border-radius: 16px; border: 1px solid #d8e6f0; box-shadow: 0 16px 40px rgba(30,58,79,0.10)">
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<img src="assets/img/diary2027/week-mallang.webp" alt="말랑 테마의 주간 화면" style="flex: 2 1 560px; min-width: 0; width: 100%; aspect-ratio: 1280 / 1000; object-fit: cover; border-radius: 16px; border: 1px solid #d8e6f0; box-shadow: 0 16px 40px rgba(30,58,79,0.10)">
+<div style="flex: 1 1 280px; min-width: 0">
+<p style="margin: 0 0 6px; font-family: 'Noto Serif KR', serif !important; font-size: 30px; font-weight: 700">주간(Weekly)</p>
+<p style="margin: 0; font-size: 16px; color: #2d4b60">기본 적으로 금주를 보여 줍니다. 원하는 주로 바로 갈 수 있습니다.&nbsp;<br>월간 보다는 자세한 메모를 쓸 수 있고, 이번 주 할 일을 체크 리스트로 만들 수 있습니다.&nbsp;</p>
+</div>
+</div>
+</div>
+</div><div id="themes" class="diary-sec" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 56px">
+<p style="margin: 0 0 10px; font-size: 14px; font-weight: 700; color: #e2475a">04 · 테마</p>
+<h2 style="margin: 0 0 12px; font-family: 'Noto Serif KR', serif !important; font-size: 40px; line-height: 1.25">5가지의 다양한 테마&nbsp;</h2>
+<p style="margin: 0 0 40px; font-size: 17px; color: #3c5a70; max-width: 720px">기본적인 틀은 똑같이 유지되며, 테마의 컨셉에 따라 색과 글꼴이 다르게 표현됩니다.<br>원하는 디자인의 테마를 바꿀 수 있으며, 적었던 내용은 유지됩니다.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 20px">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
+<img src="assets/img/diary2027/phone-simple.webp" alt="심플 테마" style="width: 100%; aspect-ratio: 390 / 844; object-fit: cover; border-radius: 22px; border: 1px solid #d8e6f0">
+<figcaption><b style="font-size: 17px">심플</b><br><span style="font-size: 14px; color: #4f6b7f">흰 종이와 검정 잉크 · Noto Serif KR</span></figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
+<img src="assets/img/diary2027/phone-mallang.webp" alt="말랑 테마" style="width: 100%; aspect-ratio: 390 / 844; object-fit: cover; border-radius: 22px; border: 1px solid #d8e6f0">
+<figcaption><b style="font-size: 17px">말랑</b><br><span style="font-size: 14px; color: #4f6b7f">딸기우유색과 둥근 모서리 · 주아</span></figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
+<img src="assets/img/diary2027/phone-dark.webp" alt="다크 테마, English 표기" style="width: 100%; aspect-ratio: 390 / 844; object-fit: cover; border-radius: 22px; border: 1px solid #d8e6f0">
+<figcaption><b style="font-size: 17px">다크</b><br><span style="font-size: 14px; color: #4f6b7f">흑백과 각진 모서리 · 나눔명조</span></figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
+<img src="assets/img/diary2027/phone-cloud.webp" alt="구름 테마" style="width: 100%; aspect-ratio: 390 / 844; object-fit: cover; border-radius: 22px; border: 1px solid #d8e6f0">
+<figcaption><b style="font-size: 17px">구름</b><br><span style="font-size: 14px; color: #4f6b7f">맑은 하늘과 버터 노랑 · 고운돋움</span></figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
+<img src="assets/img/diary2027/phone-mood.webp" alt="무드 테마, 漢字 표기" style="width: 100%; aspect-ratio: 390 / 844; object-fit: cover; border-radius: 22px; border: 1px solid #d8e6f0">
+<figcaption><b style="font-size: 17px">무드</b><br><span style="font-size: 14px; color: #4f6b7f">밤하늘과 라벤더 · 송명</span></figcaption>
+</figure>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px; margin-top: 40px">
+<figure style="margin: 0"><img src="assets/img/diary2027/year-dark.webp" alt="다크 테마의 연간 화면" style="width: 100%; aspect-ratio: 1280 / 1000; object-fit: cover; border-radius: 16px"><figcaption style="margin-top: 10px; font-size: 14px; color: #4f6b7f">다크 테마에서는 칠하는 색도 짙은 보석 톤으로 바뀌어요.</figcaption></figure>
+<figure style="margin: 0"><img src="assets/img/diary2027/month-mood.webp" alt="무드 테마의 월간 화면, 漢字 표기" style="width: 100%; aspect-ratio: 1280 / 1000; object-fit: cover; border-radius: 16px"><figcaption style="margin-top: 10px; font-size: 14px; color: #4f6b7f">무드 테마 · 漢字 표기. 요일과 월, 화면 이름까지 한자로 바뀌어요.</figcaption></figure>
+</div>
+</div>
+
+<!-- 05 DETAILS -->
+<div id="details" class="diary-sec" style="background: #1e3a4f; color: #ffffff; padding: 88px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 420px; min-width: 0">
+<p style="margin: 0 0 10px; font-size: 14px; font-weight: 700; color: #ffb3bd">05 · 디테일</p>
+<h2 style="margin: 0 0 28px; font-family: 'Noto Serif KR', serif !important; font-size: 40px; line-height: 1.25">자주 하는 일은 한 번에,&nbsp;<br>설정은 한곳에</h2>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 18px; font-size: 16px; color: #dbe8f2">
+<li><b style="color: #ffffff">날짜 팝업</b> — 날짜 칠하는 색과 메모를 한 창에 수정을 할 수 있습니다. 8색, 지우기 · 전체 지우기 · 주간 보기가 팝업으로 뜹니다.</li>
+<li><b style="color: #ffffff">설정 하나로</b> — 다이어리 이름, 테마, 날짜 표기, 주 시작 요일, 공휴일 표시와 목록 범위, 백업까지.</li>
+<li><b style="color: #ffffff">자동 저장</b> — 휴대폰에 자동 저장돼요. 백업은 가능합니다. 글을 쓰는 동안에는 화살표 키가 화면을 넘기지 않아요.</li>
+</ul>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
+<img src="assets/img/diary2027/phone-popup.webp" alt="날짜를 눌렀을 때 열리는 칠하기와 메모 팝업" style="width: 100%; aspect-ratio: 390 / 844; object-fit: cover; border-radius: 24px; border: 5px solid #33546b">
+<img src="assets/img/diary2027/phone-settings.webp" alt="설정 창" style="width: 100%; aspect-ratio: 390 / 844; object-fit: cover; border-radius: 24px; border: 5px solid #33546b; margin-top: 48px">
+</div>
+</div>
+</div><div id="theme-design" class="diary-sec" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 56px">
+<p style="margin: 0 0 10px; font-size: 14px; font-weight: 700; color: #e2475a">06 · 테마별 디자인 디테일</p>
+<h2 style="margin: 0 0 12px; font-family: 'Noto Serif KR', serif !important; font-size: 40px; line-height: 1.25">테마마다 색, 글꼴, 모양을 함께 설계했습니다</h2>
+<p style="margin: 0 0 32px; font-size: 17px; color: #3c5a70; max-width: 760px">일요일·공휴일은 빨강, 토요일은 파랑이라는 규칙은 모든 테마에서 지키고, 그 색을 각 테마의 톤에 맞췄습니다.</p>
+<div style="display: flex; flex-direction: column; border-top: 2px solid #1e3a4f">
+<div style="display: flex; flex-wrap: wrap; gap: 20px 48px; padding: 32px 0; border-bottom: 1px solid #d8e6f0">
+<div style="flex: 1 1 280px; min-width: 0">
+<h3 style="margin: 0; font-family: 'Noto Serif KR', serif !important; font-size: 26px">심플</h3>
+<p style="margin: 4px 0 10px; font-size: 15px; font-weight: 700; color: #e2475a">흰 종이와 검정 잉크</p>
+<p style="margin: 0; font-size: 15px; color: #3c5a70">가장 기본이 되는 종이 다이어리의 느낌입니다. 장식을 덜어내고 숫자와 선으로 정돈했습니다.</p>
+</div>
+<div style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #ffffff; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">바탕<br>#ffffff</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #1b1c1f; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">글자<br>#1b1c1f</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #d1293d; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">일·공휴일<br>#d1293d</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #2d5bc4; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">토요일<br>#2d5bc4</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #ffe58a; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">오늘<br>#ffe58a</span></span></div>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); gap: 14px 24px">
+<div><dt style="font-size: 13px; color: #4f6b7f">제목 글꼴</dt><dd style="margin: 2px 0 0; font-size: 16px; font-weight: 500">Noto Serif KR</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">본문 글꼴</dt><dd style="margin: 2px 0 0; font-size: 16px; font-weight: 500">Noto Sans KR</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">모양</dt><dd style="margin: 2px 0 0; font-size: 15px; font-weight: 500">제목 아래 2px 검정 선, 기본 모서리</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">날짜 칠 색 · 파스텔 8색</dt><dd style="margin: 6px 0 0"><span style="display: flex; gap: 4px"><span style="width: 18px; height: 18px; border-radius: 50%; background: #ffb5b5"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #ffd3a8"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #fff0a3"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #bfe8bf"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #b0d8ff"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #b8bdf2"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #dcc0f2"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #d6d6d6"></span></span></dd></div>
+</dl>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px 48px; padding: 32px 0; border-bottom: 1px solid #d8e6f0">
+<div style="flex: 1 1 280px; min-width: 0">
+<h3 style="margin: 0; font-family: 'Noto Serif KR', serif !important; font-size: 26px">말랑</h3>
+<p style="margin: 4px 0 10px; font-size: 15px; font-weight: 700; color: #e2475a">딸기우유처럼 부드럽게</p>
+<p style="margin: 0; font-size: 15px; color: #3c5a70">연분홍 바탕과 둥근 글씨로 귀엽고 말랑한 분위기를 냈습니다.</p>
+</div>
+<div style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #fff6f8; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">바탕<br>#fff6f8</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #5b3e49; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">글자<br>#5b3e49</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #ff5f84; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">일·공휴일<br>#ff5f84</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #4f9de6; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">토요일<br>#4f9de6</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #ffeaf0; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">면 색<br>#ffeaf0</span></span></div>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); gap: 14px 24px">
+<div><dt style="font-size: 13px; color: #4f6b7f">제목 글꼴</dt><dd style="margin: 2px 0 0; font-size: 16px; font-weight: 500">주아</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">본문 글꼴</dt><dd style="margin: 2px 0 0; font-size: 16px; font-weight: 500">고운돋움</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">모양</dt><dd style="margin: 2px 0 0; font-size: 15px; font-weight: 500">팝업 22px · 달력 표 14px 둥근 모서리</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">날짜 칠 색 · 파스텔 8색</dt><dd style="margin: 6px 0 0"><span style="display: flex; gap: 4px"><span style="width: 18px; height: 18px; border-radius: 50%; background: #ffb5b5"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #ffd3a8"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #fff0a3"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #bfe8bf"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #b0d8ff"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #b8bdf2"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #dcc0f2"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #d6d6d6"></span></span></dd></div>
+</dl>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px 48px; padding: 32px 0; border-bottom: 1px solid #d8e6f0">
+<div style="flex: 1 1 280px; min-width: 0">
+<h3 style="margin: 0; font-family: 'Noto Serif KR', serif !important; font-size: 26px">다크</h3>
+<p style="margin: 4px 0 10px; font-size: 15px; font-weight: 700; color: #e2475a">흑백의 단정함</p>
+<p style="margin: 0; font-size: 15px; color: #3c5a70">기기 설정과 상관없이 늘 어두운 화면입니다. 명조 제목과 각진 모서리로 시크하게 표현했습니다.</p>
+</div>
+<div style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #0c0c0c; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">바탕<br>#0c0c0c</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #f5f5f5; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">글자<br>#f5f5f5</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #ff4d6a; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">일·공휴일<br>#ff4d6a</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #6f97ff; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">토요일<br>#6f97ff</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #d6d6d6; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">오늘<br>#d6d6d6</span></span></div>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); gap: 14px 24px">
+<div><dt style="font-size: 13px; color: #4f6b7f">제목 글꼴</dt><dd style="margin: 2px 0 0; font-size: 16px; font-weight: 500">나눔명조</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">본문 글꼴</dt><dd style="margin: 2px 0 0; font-size: 16px; font-weight: 500">Noto Sans KR</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">모양</dt><dd style="margin: 2px 0 0; font-size: 15px; font-weight: 500">모든 모서리 0px, 제목 아래 3px 선</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">날짜 칠 색 · 보석 톤 8색</dt><dd style="margin: 6px 0 0"><span style="display: flex; gap: 4px"><span style="width: 18px; height: 18px; border-radius: 50%; background: #8e2f40"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #8f5326"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #7f6a1c"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #2e6b4c"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #285b8f"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #3b408f"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #683a85"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #4a4a4a"></span></span></dd></div>
+</dl>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px 48px; padding: 32px 0; border-bottom: 1px solid #d8e6f0">
+<div style="flex: 1 1 280px; min-width: 0">
+<h3 style="margin: 0; font-family: 'Noto Serif KR', serif !important; font-size: 26px">구름</h3>
+<p style="margin: 4px 0 10px; font-size: 15px; font-weight: 700; color: #e2475a">맑은 하늘과 버터 노랑</p>
+<p style="margin: 0; font-size: 15px; color: #3c5a70">하늘색을 중심으로 깨끗하고 시원하게, 오늘 표시의 버터 노랑과 산호빛 빨강으로 따뜻함을 더했습니다.</p>
+</div>
+<div style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #f5fbff; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">바탕<br>#f5fbff</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #1e3a4f; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">글자<br>#1e3a4f</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #ec5d52; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">일·공휴일<br>#ec5d52</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #2b7bd3; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">토요일<br>#2b7bd3</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #3aa0e6; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">강조<br>#3aa0e6</span></span></div>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); gap: 14px 24px">
+<div><dt style="font-size: 13px; color: #4f6b7f">제목 글꼴</dt><dd style="margin: 2px 0 0; font-size: 16px; font-weight: 500">고운돋움</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">본문 글꼴</dt><dd style="margin: 2px 0 0; font-size: 16px; font-weight: 500">고운돋움</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">모양</dt><dd style="margin: 2px 0 0; font-size: 15px; font-weight: 500">위쪽 하늘 그라데이션과 구름, 팝업 18px 모서리</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">날짜 칠 색 · 파스텔 8색</dt><dd style="margin: 6px 0 0"><span style="display: flex; gap: 4px"><span style="width: 18px; height: 18px; border-radius: 50%; background: #ffb5b5"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #ffd3a8"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #fff0a3"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #bfe8bf"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #b0d8ff"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #b8bdf2"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #dcc0f2"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #d6d6d6"></span></span></dd></div>
+</dl>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px 48px; padding: 32px 0; border-bottom: 1px solid #d8e6f0">
+<div style="flex: 1 1 280px; min-width: 0">
+<h3 style="margin: 0; font-family: 'Noto Serif KR', serif !important; font-size: 26px">무드</h3>
+<p style="margin: 4px 0 10px; font-size: 15px; font-weight: 700; color: #e2475a">밤하늘과 라벤더</p>
+<p style="margin: 0; font-size: 15px; color: #3c5a70">짙은 보랏빛 남색 바탕 위로 은은한 빛이 번지는 밤 분위기입니다. 늘 어두운 화면으로 보입니다.</p>
+</div>
+<div style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #1d1b2f; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">바탕<br>#1d1b2f</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #ece6f6; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">글자<br>#ece6f6</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #ff8d9e; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">일·공휴일<br>#ff8d9e</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #92b6ff; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">토요일<br>#92b6ff</span></span><span style="display: flex; flex-direction: column; align-items: center; gap: 6px; width: 64px"><span style="width: 40px; height: 40px; border-radius: 50%; background: #bba8ff; border: 1px solid rgba(30,58,79,0.18)"></span><span style="font-size: 12px; color: #4f6b7f; text-align: center; line-height: 1.3">강조<br>#bba8ff</span></span></div>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); gap: 14px 24px">
+<div><dt style="font-size: 13px; color: #4f6b7f">제목 글꼴</dt><dd style="margin: 2px 0 0; font-size: 16px; font-weight: 500">송명</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">본문 글꼴</dt><dd style="margin: 2px 0 0; font-size: 16px; font-weight: 500">고운바탕</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">모양</dt><dd style="margin: 2px 0 0; font-size: 15px; font-weight: 500">화면 오른쪽 위의 은은한 빛</dd></div>
+<div><dt style="font-size: 13px; color: #4f6b7f">날짜 칠 색 · 파스텔 8색</dt><dd style="margin: 6px 0 0"><span style="display: flex; gap: 4px"><span style="width: 18px; height: 18px; border-radius: 50%; background: #ffb5b5"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #ffd3a8"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #fff0a3"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #bfe8bf"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #b0d8ff"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #b8bdf2"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #dcc0f2"></span><span style="width: 18px; height: 18px; border-radius: 50%; background: #d6d6d6"></span></span></dd></div>
+</dl>
+</div>
+</div>
+</div>
+</div>
+
+<!-- 07 TECH -->
+<div id="process" class="diary-sec" style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 88px">
+<p style="margin: 0 0 10px; font-size: 14px; font-weight: 700; color: #e2475a">07 · 만든 방식</p>
+<h2 style="margin: 0 0 32px; font-family: 'Noto Serif KR', serif !important; font-size: 40px; line-height: 1.25">하나의 웹 코드로 브라우저와 앱을 함께</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px">
+<div style="background: #f3f8fc; border-radius: 18px; padding: 24px"><p style="margin: 0 0 6px; font-size: 13px; color: #4f6b7f">화면</p><p style="margin: 0; font-size: 16px; font-weight: 500">HTML · CSS · JavaScript 한 파일, 라이브러리 없이</p></div>
+<div style="background: #f3f8fc; border-radius: 18px; padding: 24px"><p style="margin: 0 0 6px; font-size: 13px; color: #4f6b7f">앱</p><p style="margin: 0; font-size: 16px; font-weight: 500">Capacitor 9로 감싼 안드로이드 프로젝트</p></div>
+<div style="background: #f3f8fc; border-radius: 18px; padding: 24px"><p style="margin: 0 0 6px; font-size: 13px; color: #4f6b7f">저장</p><p style="margin: 0; font-size: 16px; font-weight: 500">기기 저장소(Preferences) + JSON 백업 파일 공유</p></div>
+<div style="background: #f3f8fc; border-radius: 18px; padding: 24px"><p style="margin: 0 0 6px; font-size: 13px; color: #4f6b7f">글꼴</p><p style="margin: 0; font-size: 16px; font-weight: 500">한글 글꼴 7종을 앱에 포함, 인터넷 없이 열림 (OFL)</p></div>
+</div>
+</div>
+
+<!-- NEXT -->
+<div style="background: linear-gradient(#ffffff, #cfe9fb); padding: 72px 24px 88px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0 0 10px; font-size: 14px; font-weight: 700; color: #e2475a">다음 단계</p>
+<h2 style="margin: 0 0 16px; font-family: 'Noto Serif KR', serif !important; font-size: 36px; line-height: 1.3">Play 스토어 비공개 테스트, 그다음은 아이폰</h2>
+<p style="margin: 0; font-size: 16px; color: #2d4b60">테스터 12명과 14일 비공개 테스트를 거쳐 출시하고, 아이폰 버전과 2028년 달력 업데이트를 이어 갈 계획이에요.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="diary-2027/index.html" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #1e3a4f; color: #ffffff; font-size: 16px; font-weight: 500; text-decoration: none">웹 버전 써 보기</a>
+</div>
+</div>
+<p style="max-width: 1200px; margin: 48px auto 0; font-size: 13px; color: #4f6b7f">© 2026 윤가현 · 공휴일 기준: 우주항공청 「2027년 월력요항」(2026.6.29 발표) · Claude와 함께 제작</p>
+</div>
+</div>
+
+    <!-- Prev / Next -->
+    <nav class="detail-next" aria-label="다른 프로젝트">
+      <a href="cardnews-detail.html"><span>← Previous</span><strong>Card News</strong></a>
+      <a href="portfolio-site-detail.html"><span>Next →</span><strong>YGH Portfolio</strong></a>
+    </nav>
+
+  </main>
+
+  <footer id="footer" class="footer position-relative">
+    <div class="container">
+      <div class="copyright text-center">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Yoongh</strong> <span>All Rights Reserved</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS Files -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/detail.js"></script>
+
+</body>
+
+</html>

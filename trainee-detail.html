@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trainee Collection | Portfolio YGH</title>
+  <meta name="description" content="윤가현 포트폴리오 — 아이돌 연습생 수집·육성 모바일 웹 게임 Trainee Collection">
+  <meta name="robots" content="noindex, nofollow">
+  <link href="assets/img/icon/Yoon1.png" rel="icon">
+  <link href="assets/img/icon/Yoon1.png" rel="apple-touch-icon">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS Files -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/portfolio-refresh.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+  <link href="assets/css/studio-layout.css" rel="stylesheet">
+  <style>
+    .tc-detail{word-break:keep-all}
+    .tc-detail .detail-hero-media{background:#fff8fc}
+    .tc-detail .detail-hero-media img{object-fit:contain}
+    .tc-detail .tc-shot{max-width:320px;margin:0 auto}
+    .tc-detail .tc-shot img{border-radius:28px;border:7px solid #5b49b8;box-shadow:0 24px 50px -20px rgba(74,58,143,.45)}
+
+    /* Play */
+    .tc-proto{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,5vw,72px);align-items:center;background:linear-gradient(180deg,#EFE6FF 0%,#FFF2F8 100%);border-radius:28px;padding:clamp(24px,4vw,56px)}
+    .tc-proto-text h2{margin-bottom:14px}
+    .tc-proto-text ol{margin:18px 0 26px;padding-left:20px;line-height:1.9}
+    .tc-proto-text li{color:#4a4560!important}
+    .tc-proto-text .btn-proto{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;background:#7b63d6;color:#fff;font-weight:600;font-size:14px;text-decoration:none}
+    .tc-proto-text .btn-proto:hover{background:#5b49b8;color:#fff}
+    .tc-proto-text small{display:block;margin-top:12px;color:#7a6cb2;font-size:12px}
+    .tc-phone-box{width:438px;max-width:100%;height:760px}
+    .tc-phone{width:438px;height:760px;border-radius:48px;background:#3e2f86;padding:12px;box-shadow:0 30px 70px -24px rgba(62,47,134,.55);transform-origin:top left}
+    .tc-phone{position:relative}
+    .tc-phone iframe{display:block;width:100%;height:100%;border:0;border-radius:36px;background:#f1ecff}
+    .tc-start{position:absolute;inset:12px;border:0;padding:0;border-radius:36px;overflow:hidden;cursor:pointer;background:#f1ecff}
+    .tc-start img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.92)}
+    .tc-start span{position:absolute;left:50%;bottom:22%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:6px;padding:14px 26px;border-radius:999px;background:#7b63d6;color:#fff;font-weight:700;font-size:16px;white-space:nowrap;box-shadow:0 10px 24px -8px rgba(62,47,134,.6);transition:transform .15s}
+    .tc-start:hover span{transform:translateX(-50%) scale(1.05)}
+    .tc-start i{font-size:20px}
+    @media(max-width:991px){
+      .tc-proto{grid-template-columns:minmax(0,1fr)}
+      .tc-phone-box{margin:0 auto}
+    }
+
+    /* 상세페이지 보드 */
+    .tc-boards{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+    .tc-boards a{display:block;line-height:0}
+    .tc-boards img{width:100%;height:auto;display:block}
+    .tc-boards{scroll-margin-top:90px}
+    .tc-last{position:relative}
+    .tc-last .tc-totop{position:absolute;left:0;right:0;bottom:0;height:6.2%;cursor:pointer;z-index:2}
+  </style>
+</head>
+
+<body class="detail-page tc-detail">
+
+  <header id="header" class="header studio-header">
+    <div class="studio-header-inner">
+      <a class="studio-wordmark" href="index.html#hero" aria-label="Yoon Gahyeon home">YGH<span>.</span></a>
+      <nav id="navmenu" class="navmenu" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="index.html#skills">Archive</a></li>
+          <li><a href="index.html#portfolio" class="active">Projects</a></li>
+          <li><a href="index.html#resume">About</a></li>
+        </ul>
+      </nav>
+      <p class="studio-side-foot">Design · Film · Art</p>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Detail Hero -->
+    <section class="detail-hero">
+      <div class="detail-hero-media">
+        <img src="assets/img/trainee/cover.jpg" alt="Trainee Collection의 타이틀, 홈, 게임 선택 화면">
+      </div>
+      <div class="detail-hero-info" data-aos="fade-left">
+        <p class="detail-index">Design / Game</p>
+        <h1>Trainee Collection</h1>
+        <p class="detail-tagline">아이돌 연습생을 모으고 키우는 파스텔 캐주얼 게임</p>
+        <p class="detail-quote">"짧게 놀고, 오래 키우는 게임"<br>미니게임으로 재화를 벌고, 스카우트와 육성으로 나만의 연습생을 완성하는 모바일 웹 게임</p>
+        <dl class="detail-meta">
+          <div><dt>Project Type</dt><dd>Mobile Web Game</dd></div>
+          <div><dt>Role</dt><dd>기획 · UI 디자인 · 개발</dd></div>
+          <div><dt>Year</dt><dd>2026</dd></div>
+          <div class="wide"><dt>Tools</dt><dd>HTML5 Canvas · JavaScript · Claude</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Tabs -->
+    <nav class="detail-tabs" aria-label="프로젝트 내용">
+      <ul>
+        <li><a href="#overview" class="active">Overview</a></li>
+        <li><a href="#play">Play</a></li>
+        <li><a href="#detail">Detail Page</a></li>
+      </ul>
+    </nav>
+
+    <div class="detail-body">
+
+      <section id="overview" class="detail-block">
+        <div class="detail-split">
+          <div>
+            <p class="detail-label">Overview</p>
+            <h2>Project Overview</h2>
+            <p>짧게 끝나는 미니게임을 중심에 두고, 그 보상이 연습생 수집과 육성으로 이어지도록 설계했습니다. 한 손으로도 즐길 수 있게 세로 화면, 큰 버튼, 한눈에 이해되는 팝업을 기준으로 삼았습니다.</p>
+            <p>여행 떠나기(러닝), 버블 터트리기, 버블 슈터 3가지 미니게임에서 코인·티켓·다이아를 모으고, 스카우트와 아이템 뽑기, 연습실 육성으로 세 명의 연습생(도윤, 서준, 고준범)을 키웁니다. 라벤더 파스텔 톤과 둥근 모서리로 화면 30여 개의 디자인을 통일하고, HTML5 Canvas로 직접 구현했습니다.</p>
+          </div>
+          <div class="detail-media tc-shot"><img src="assets/img/trainee/screen-hub.webp" alt="Trainee Collection 홈 화면" loading="lazy"></div>
+        </div>
+      </section>
+
+      <section id="play" class="detail-block">
+        <div class="tc-proto">
+          <div class="tc-proto-text">
+            <p class="detail-label">Play</p>
+            <h2>직접 해 보는 Trainee Collection</h2>
+            <p>실제로 플레이할 수 있는 게임입니다. 휴대폰 화면을 눌러 바로 시작해 보세요.</p>
+            <ol>
+              <li>타이틀에서 &lsquo;시작하기&rsquo;를 눌러 홈으로 들어갑니다.</li>
+              <li>미니게임에서 여행 떠나기, 버블 터트리기, 버블 슈터 중 하나를 골라 플레이합니다.</li>
+              <li>얻은 재화로 스카우트·아이템 뽑기를 하고, 연습실에서 연습생을 육성해 봅니다.</li>
+            </ol>
+            <a class="btn-proto" href="trainee-game/index.html" target="_blank" rel="noopener">새 창에서 크게 보기 <i class="bi bi-box-arrow-up-right"></i></a>
+            <small>게임 진행 기록은 이 브라우저에만 저장되며, 서버로 전송되지 않습니다.</small>
+          </div>
+          <div class="tc-phone-box"><div class="tc-phone">
+            <iframe data-src="trainee-game/index.html" title="Trainee Collection 게임"></iframe>
+            <button type="button" class="tc-start" aria-label="게임 시작하기">
+              <img src="assets/img/trainee/screen-title.webp" alt="">
+              <span><i class="bi bi-play-fill"></i> 눌러서 플레이</span>
+            </button>
+          </div></div>
+        </div>
+      </section>
+
+      <section id="detail" class="detail-block">
+        <div class="detail-head">
+          <p class="detail-label">Detail Page</p>
+          <h2>기획부터 구현까지</h2>
+          <p>게임 루프, 미니게임, 육성 시스템, 디자인과 구현 과정을 정리한 상세페이지입니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
+        </div>
+        <div class="tc-boards" id="tc-boards">
+          <a href="assets/img/trainee/board-01-intro.jpg" class="glightbox" data-gallery="trainee" title="01 소개 · 게임 루프"><img src="assets/img/trainee/board-01-intro.jpg" alt="Trainee Collection 소개와 게임 루프" loading="lazy" width="1440" height="2590"></a>
+          <a href="assets/img/trainee/board-02-games.jpg" class="glightbox" data-gallery="trainee" title="02 미니게임"><img src="assets/img/trainee/board-02-games.jpg" alt="Trainee Collection 미니게임 3종" loading="lazy" width="1440" height="2218"></a>
+          <a href="assets/img/trainee/board-03-grow.jpg" class="glightbox" data-gallery="trainee" title="03 상점 · 아이템 · 육성"><img src="assets/img/trainee/board-03-grow.jpg" alt="Trainee Collection 상점, 아이템과 육성 시스템" loading="lazy" width="1440" height="3197"></a>
+          <div class="tc-last">
+            <a href="assets/img/trainee/board-04-design.jpg" class="glightbox" data-gallery="trainee" title="04 디자인 · 구현"><img src="assets/img/trainee/board-04-design.jpg" alt="Trainee Collection 디자인 시스템과 구현" loading="lazy" width="1440" height="2866"></a>
+            <a href="#tc-boards" class="tc-totop" aria-label="상세페이지 첫 장으로 이동"></a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Prev / Next -->
+    <nav class="detail-next" aria-label="다른 프로젝트">
+      <a href="tripick-detail.html"><span>← Previous</span><strong>TripPick</strong></a>
+      <a href="monglebears-details.html"><span>Next →</span><strong>Mongle Bears</strong></a>
+    </nav>
+
+  </main>
+
+  <footer id="footer" class="footer position-relative">
+    <div class="container">
+      <div class="copyright text-center">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Yoongh</strong> <span>All Rights Reserved</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS Files -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/detail.js"></script>
+
+  <script>
+    // 좁은 화면에서는 휴대폰 프레임을 비율 그대로 축소
+    (function () {
+      var box = document.querySelector('.tc-phone-box');
+      if (!box) return;
+      var phone = box.querySelector('.tc-phone');
+      function fit() {
+        var s = Math.min(1, box.clientWidth / 438);
+        phone.style.transform = s < 1 ? 'scale(' + s + ')' : '';
+        box.style.height = (760 * s) + 'px';
+      }
+      fit();
+      window.addEventListener('resize', fit);
+
+      // 상세페이지 마지막 장의 푸터를 누르면 첫 장으로
+      var totop = document.querySelector('.tc-totop'), boards = document.getElementById('tc-boards');
+      if (totop && boards) totop.addEventListener('click', function (e) {
+        e.preventDefault();
+        var y = boards.getBoundingClientRect().top + window.scrollY - 90;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      });
+
+      // 게임은 용량이 커서(약 11MB) 눌렀을 때 불러온다
+      var btn = box.querySelector('.tc-start'), frame = box.querySelector('iframe');
+      btn.addEventListener('click', function () {
+        frame.src = frame.getAttribute('data-src');
+        btn.remove();
+        frame.focus();
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
